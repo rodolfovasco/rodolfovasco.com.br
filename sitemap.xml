@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://rodolfovasco.com.br/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://rodolfovasco.com.br/"/>
@@ -12,7 +12,7 @@
   </url>
   <url>
     <loc>https://rodolfovasco.com.br/en/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://rodolfovasco.com.br/"/>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://rodolfovasco.com.br/es/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://rodolfovasco.com.br/"/>
@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://rodolfovasco.com.br/artigos/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://rodolfovasco.com.br/artigos/"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://rodolfovasco.com.br/en/articles/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://rodolfovasco.com.br/artigos/"/>
@@ -52,13 +52,43 @@
   </url>
   <url>
     <loc>https://rodolfovasco.com.br/es/articulos/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://rodolfovasco.com.br/artigos/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://rodolfovasco.com.br/en/articles/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://rodolfovasco.com.br/es/articulos/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://rodolfovasco.com.br/artigos/"/>
+  </url>
+  <url>
+    <loc>https://rodolfovasco.com.br/artigos/spf-dkim-dmarc-exigencias-gmail-yahoo-outlook/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://rodolfovasco.com.br/artigos/spf-dkim-dmarc-exigencias-gmail-yahoo-outlook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rodolfovasco.com.br/en/articles/spf-dkim-dmarc-gmail-yahoo-outlook-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rodolfovasco.com.br/es/articulos/spf-dkim-dmarc-requisitos-gmail-yahoo-outlook/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rodolfovasco.com.br/artigos/spf-dkim-dmarc-exigencias-gmail-yahoo-outlook/"/>
+  </url>
+  <url>
+    <loc>https://rodolfovasco.com.br/en/articles/spf-dkim-dmarc-gmail-yahoo-outlook-requirements/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://rodolfovasco.com.br/artigos/spf-dkim-dmarc-exigencias-gmail-yahoo-outlook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rodolfovasco.com.br/en/articles/spf-dkim-dmarc-gmail-yahoo-outlook-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rodolfovasco.com.br/es/articulos/spf-dkim-dmarc-requisitos-gmail-yahoo-outlook/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rodolfovasco.com.br/artigos/spf-dkim-dmarc-exigencias-gmail-yahoo-outlook/"/>
+  </url>
+  <url>
+    <loc>https://rodolfovasco.com.br/es/articulos/spf-dkim-dmarc-requisitos-gmail-yahoo-outlook/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://rodolfovasco.com.br/artigos/spf-dkim-dmarc-exigencias-gmail-yahoo-outlook/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://rodolfovasco.com.br/en/articles/spf-dkim-dmarc-gmail-yahoo-outlook-requirements/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://rodolfovasco.com.br/es/articulos/spf-dkim-dmarc-requisitos-gmail-yahoo-outlook/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://rodolfovasco.com.br/artigos/spf-dkim-dmarc-exigencias-gmail-yahoo-outlook/"/>
   </url>
   <url>
     <loc>https://rodolfovasco.com.br/artigos/data-analytics-o-que-e-e-por-onde-comecar/</loc>

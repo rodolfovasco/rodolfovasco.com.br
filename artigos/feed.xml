@@ -7,6 +7,14 @@
     <description>Artigos de Rodolfo Vasco sobre inteligência artificial, martech, performance, analytics e SEO, AEO e GEO, com a experiência de 17 anos de mercado.</description>
     <language>pt-BR</language>
     <item>
+      <title>SPF, DKIM e DMARC: o que exigem Gmail, Yahoo e Outlook</title>
+      <link>https://rodolfovasco.com.br/artigos/spf-dkim-dmarc-exigencias-gmail-yahoo-outlook/</link>
+      <guid isPermaLink="true">https://rodolfovasco.com.br/artigos/spf-dkim-dmarc-exigencias-gmail-yahoo-outlook/</guid>
+      <pubDate>Mon, 30 Nov 2026 09:00:00 -0300</pubDate>
+      <category>Martech</category>
+      <description>SPF, DKIM e DMARC são os três registros que provam que um e-mail veio mesmo do seu domínio. Gmail, Yahoo e Outlook exigem essa autenticação de quem envia em volume, e o ponto de partida é ter SPF e DKIM passando, DMARC ao menos em p=none e um descadastro simples.</description>
+    </item>
+    <item>
       <title>Tráfego de IA no GA4: como medir ChatGPT e Gemini</title>
       <link>https://rodolfovasco.com.br/artigos/trafego-de-ia-no-ga4-como-medir/</link>
       <guid isPermaLink="true">https://rodolfovasco.com.br/artigos/trafego-de-ia-no-ga4-como-medir/</guid>

@@ -3,6 +3,7 @@
 > IA & Martech: Head de Marketing com 17 anos de experiência na interseção entre marketing e tecnologia. Atendeu mais de 50 marcas, de pequeno a grande porte, e soma mais de 40 certificações profissionais oficiais.
 
 ## Artigos
+- [Relatório Generative AI no GA4: o que mostra e como usar](https://rodolfovasco.com.br/artigos/relatorio-generative-ai-ga4-como-usar/): O GA4 ganhou um relatório com impressões e cliques de AI Overviews e AI Mode por página. Veja como ativar, o que ele mostra e o que ele não mostra.
 - [Comércio agêntico: como preparar a loja para agentes de IA](https://rodolfovasco.com.br/artigos/comercio-agentico-como-preparar-a-loja/): Comércio agêntico: entenda como agentes de IA pesquisam e compram, o que Google, OpenAI e Adobe anunciaram e como preparar catálogo, site e medição.
 - [Core update do Google: o que é e como se preparar](https://rodolfovasco.com.br/artigos/core-update-google-como-se-preparar/): O Google anunciou um core update para dezembro de 2026. Entenda o que é, o que fazer antes, como analisar quedas no Search Console e o que evitar.
 - [Anúncios no ChatGPT: o que muda para quem faz mídia](https://rodolfovasco.com.br/artigos/anuncios-no-chatgpt-o-que-muda-para-midia/): O ChatGPT passou a exibir anúncios no Brasil. Veja como funcionam, quem os vê, como se compra e o que o time de mídia deve testar e medir.
@@ -52,6 +53,7 @@ Google Ads Certified, Meta Blueprint, HubSpot Expert, LinkedIn Expert, Bing Prof
 > AI & Martech: Head of Marketing with 17 years of experience at the intersection of marketing and technology. Has served more than 50 brands, from small to large, and holds more than 40 official professional certifications.
 
 ### Articles
+- [GA4 Generative AI report: what it shows and how to use it](https://rodolfovasco.com.br/en/articles/ga4-generative-ai-report-how-to-use/): GA4 now has a report with impressions and clicks from AI Overviews and AI Mode by page. Learn how to turn it on, what it shows and what it leaves out.
 - [Agentic commerce: how to prepare your store for AI agents](https://rodolfovasco.com.br/en/articles/agentic-commerce-how-to-prepare-your-store/): Agentic commerce: how AI agents research and buy, what Google, OpenAI and Adobe have announced, and how to prepare your catalog, site and measurement.
 - [Google core update: what it is and how to prepare](https://rodolfovasco.com.br/en/articles/google-core-update-how-to-prepare/): Google announced a core update for December 2026. See what it is, what to do beforehand, how to read drops in Search Console and what to avoid.
 - [ChatGPT ads: what changes for paid media teams](https://rodolfovasco.com.br/en/articles/chatgpt-ads-what-changes-for-media/): ChatGPT now shows ads, including in Brazil. Learn how they work, who sees them, how buying and bidding work, and what a paid media team should test.
@@ -101,6 +103,7 @@ Google Ads Certified, Meta Blueprint, HubSpot Expert, LinkedIn Expert, Bing Prof
 > IA & Martech: Head de Marketing con 17 años de experiencia en la intersección entre marketing y tecnología. Ha atendido a más de 50 marcas, de pequeñas a grandes, y suma más de 40 certificaciones profesionales oficiales.
 
 ### Artículos
+- [Informe Generative AI en GA4: qué muestra y cómo usarlo](https://rodolfovasco.com.br/es/articulos/informe-generative-ai-ga4-como-usar/): GA4 tiene un informe con impresiones y clics de AI Overviews y AI Mode por página. Aprende a activarlo, qué muestra y qué deja fuera.
 - [Comercio agéntico: cómo preparar tu tienda para la IA](https://rodolfovasco.com.br/es/articulos/comercio-agentico-como-preparar-tu-tienda/): Comercio agéntico: cómo investigan y compran los agentes de IA, qué anunciaron Google, OpenAI y Adobe y cómo preparar catálogo, sitio y medición.
 - [Core update de Google: qué es y cómo prepararse](https://rodolfovasco.com.br/es/articulos/core-update-de-google-como-prepararse/): Google anunció un core update para diciembre de 2026. Mira qué es, qué hacer antes, cómo analizar caídas en Search Console y qué evitar.
 - [Anuncios en ChatGPT: qué cambia para medios pagados](https://rodolfovasco.com.br/es/articulos/anuncios-en-chatgpt-que-cambia-para-medios/): ChatGPT ya muestra anuncios, también en Brasil y México. Mira cómo funcionan, quién los ve, cómo se compra y qué debe probar un equipo de medios.

@@ -7,6 +7,14 @@
     <description>Articles by Rodolfo Vasco on artificial intelligence, martech, performance, analytics and SEO, AEO and GEO, drawing on 17 years in the market.</description>
     <language>en</language>
     <item>
+      <title>GA4 Generative AI report: what it shows and how to use it</title>
+      <link>https://rodolfovasco.com.br/en/articles/ga4-generative-ai-report-how-to-use/</link>
+      <guid isPermaLink="true">https://rodolfovasco.com.br/en/articles/ga4-generative-ai-report-how-to-use/</guid>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 -0300</pubDate>
+      <category>Analytics</category>
+      <description>The Generative AI report in Google Analytics shows impressions, clicks and CTR for your pages in AI Overviews and AI Mode, by page, country and device, using data from a linked Search Console property. It has no position or query data and is not joined to sessions or conversions, so use it to prioritize pages, not to measure business results.</description>
+    </item>
+    <item>
       <title>Agentic commerce: how to prepare your store for AI agents</title>
       <link>https://rodolfovasco.com.br/en/articles/agentic-commerce-how-to-prepare-your-store/</link>
       <guid isPermaLink="true">https://rodolfovasco.com.br/en/articles/agentic-commerce-how-to-prepare-your-store/</guid>

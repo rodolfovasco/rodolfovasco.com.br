@@ -414,6 +414,7 @@ def llms_section(l, top):
     arts = lang_articles(l["code"])
     if arts:
         o += ["%s %s" % (sub, l["art_h1"])] + ["- [%s](%s%s): %s" % (a["fm"]["title"], SITE, a["url"], a["fm"]["description"]) for a in arts] + [""]
+    o += ["%s %s" % (sub, l["rail_faq"])] + ["- %s %s" % (q, a) for q, a, _ in l["faq"]] + [""]
     o += ["%s %s" % (sub, l["llms_craft"])] + ["- " + x for x, _ in l["craft"]] + [""]
     o += ["%s %s" % (sub, l["llms_cases"])] + ["- %s: %s" % (n, ch) for _, n, ch, _ in l["cases"]] + [""]
     o += ["%s %s" % (sub, l["llms_edu"])] + ["- %s: %s" % (i, d.replace("<br>", "; ")) for i, d in l["edu"]] + [""]

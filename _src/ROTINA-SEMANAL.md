@@ -20,6 +20,12 @@ Objetivo: toda segunda-feira, preparar e **publicar** UM artigo novo (PT, EN e E
 ## 2. Pesquisar
 Ler fontes oficiais/confiáveis (documentação das plataformas, anúncios oficiais, pesquisas com metodologia). Anotar as URLs. Se uma informação não for confirmada, deixar de fora.
 
+**Plano B (nunca ficar sem post na semana).** Se as fontes oficiais do tema escolhido não puderem ser lidas (por exemplo, erro `PROVENANCE_REQUIRED`, página sem conteúdo ou domínio bloqueado), não desistir da semana e não escrever de memória. Em vez disso:
+1. Trocar para outro tema de marketing digital (qualquer das áreas da seção 1, passando pela anti-duplicidade) cujas fontes possam ser lidas nesta execução. Preferir temas em que dê para ler pelo menos uma fonte primária (documentação ou página oficial de plataforma, órgão ou padrão) além de fontes secundárias.
+2. Se o tema ficar só com fontes secundárias, escrever mesmo assim, atribuindo cada afirmação à fonte que a fez, avisando no texto que o dado deve ser confirmado na fonte oficial e sinalizando quais fontes vendem produto da área.
+3. Registrar no PR o tema original, o motivo da troca e quais páginas não puderam ser lidas, e listar em "O que revisar" tudo o que não foi confirmado em fonte primária.
+4. As regras de não inventar e de fonte consultada nesta execução continuam valendo. Só vale o Plano B se houver ao menos uma fonte lida para cada afirmação factual; caso contrário, escolher outro tema.
+
 ## 3. Escrever (3 arquivos)
 Criar `_src/articles/<id>/pt.md`, `en.md`, `es.md` (`<id>` = slug curto em PT sem acento). Formato exato, igual aos existentes:
 
@@ -66,7 +72,7 @@ NODE_PATH=$(npm root -g) node _src/og.js .
    - tema na área permitida e com evidência de busca em alta (seção 1);
    - anti-duplicidade aprovada (seção 1), inclusive contra PRs abertos;
    - build e validações da seção 4 passaram (3 idiomas gerados, JSON-LD válido, links internos existentes, title/description nos limites, imagens og criadas);
-   - todo dado, nome de produto e afirmação factual tem fonte consultada nesta execução e listada em "Fontes"; nada inventado;
+   - todo dado, nome de produto e afirmação factual tem fonte consultada nesta execução e listada em "Fontes"; nada inventado; no Plano B, afirmações só de fontes secundárias contam, desde que atribuídas e sinalizadas no texto;
    - sem conflito com a `main` (se houver, fazer merge da `main` na branch, aceitar a versão da `main` nos arquivos gerados e rodar o build de novo);
    - CI do repositório verde, se existir.
 4. Se todas passarem: fazer o merge do PR (`merge_pull_request`, método merge), confirmar que o PR consta como merged e informar a URL pública do artigo (`https://rodolfovasco.com.br/artigos/<slug>/`; o site atualiza em 1 a 2 minutos).
